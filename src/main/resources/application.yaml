@@ -1,0 +1,11 @@
+
+spring:
+  application:
+    name: IT213_Session10_Bai2
+
+# Cấu hình Langfuse Tracing
+langfuse:
+  public-key: ${LANGFUSE_PUBLIC_KEY:pk-lf-default-key}
+  secret-key: ${LANGFUSE_SECRET_KEY:sk-lf-default-key}
+  host: ${LANGFUSE_HOST:https://cloud.langfuse.com}
+  flush-interval-seconds: 5
